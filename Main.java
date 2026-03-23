@@ -1,16 +1,27 @@
 public class Main{
 	public static void main(String[] arg) {
-		/*
-		 //Exercice1
+		
+		 //Exercice1: afficher helloworld
 		 String texte = "Hello world";
-		System.out.println(texte);*/
+		System.out.println(texte);
 		
 		//Exercice2: fonction poour affchier le message Bonjour Marry
-		Main.affichage("Marry");
+		Main.affichage("Marty");
+		
+		//Exercice 3: parcourir un tableau a la recherche du nombre fois que 0 apparait
+		int[] tab = {1,4,0,5,45,0,6};
+		int cpt = 0;
+		
+		for(int i = 0; i < tab.length; i++ ) {
+			if (tab[i] == 0)
+				cpt++;
+		}
+		System.out.println("le nombre de 0nest : " + cpt);
+
 	}
 	
 	public static void affichage(final String text) {
-		System.out.print("Bonjour " + text);
+		System.out.println("Bonjour " + text);
 	}
+	
 }
-
