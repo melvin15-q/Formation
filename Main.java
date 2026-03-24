@@ -16,7 +16,7 @@ public class Main{
 			if (tab[i] == 0)
 				cpt++;
 		}
-		System.out.println("le nombre de 0nest : " + cpt);
+		System.out.println("le nombre de est : " + cpt);
 
 	}
 	
