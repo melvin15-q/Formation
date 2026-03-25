@@ -1,6 +1,6 @@
 public class Main{
 	public static void main(String[] arg) {
-		
+/*		
 		 //Exercice1: afficher helloworld
 		 String texte = "Hello world";
 		System.out.println(texte);
@@ -16,12 +16,18 @@ public class Main{
 			if (tab[i] == 0)
 				cpt++;
 		}
-		System.out.println("le nombre de est : " + cpt);
+		System.out.println("le nombre de est : " + cpt);*/
+		
+		
+		Kit kitDemarage = new Kit();
+		kitDemarage.affichageKit();
+		
+		
 
 	}
 	
-	public static void affichage(final String text) {
+	/*public static void affichage(final String text) {
 		System.out.println("Bonjour " + text);
-	}
+	}*/
 	
 }
