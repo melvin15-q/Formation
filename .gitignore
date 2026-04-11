@@ -1,3 +1,4 @@
+# Archives et exécutables
 *.tar
 *.tar.*
 *.jar
@@ -6,9 +7,22 @@
 *.deb
 *.zip
 *.tgz
-*.log
-*.log.*
 *.sig
 
+# Logs et temporaires
+*.log
+*.log.*
+.DS_Store
+
+# Java - Fichiers compilés (IMPORTANT)
+*.class
+bin/
+
+# Eclipse - Configuration locale (IMPORTANT)
+.project
+.classpath
+.settings/
+.metadata/
+
+# Dossiers spécifiques (Vérifie si tu en as vraiment besoin)
 pkg/
-src/
